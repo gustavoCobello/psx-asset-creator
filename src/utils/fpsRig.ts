@@ -238,7 +238,7 @@ export function buildViewModel(id: Loadout, textures: TextureAsset[], outfit: Ou
         sleeve(201,8,61,61,cloth.canvas,trim);
         sleeve(217,6,62,62,cloth.canvas,trim);
       }
-      if (cuff === 'storm') sleeve(319,17,42,38,cloth.wool,trim);
+      if (cuff === 'storm') sleeve(322,22,47,44,cloth.nylon,trim);
       else sleeve(305,39,47,38,cloth.wool,cuff==='knit'?trim:'#504d4a');
       if (cuff === 'fur') {
         sleeve(298,27,57,53,cloth.fur,trim);
@@ -249,15 +249,17 @@ export function buildViewModel(id: Loadout, textures: TextureAsset[], outfit: Ou
         piece(elbow,new T.BoxGeometry(17,4,13),cloth.leather,trim,[0,51,302]);
       }
     }
-    hand(wrist,bare ? [65,65,60] : [73,73,56],[0,0,0]);
-    hand(palm,bare ? [40,89,88] : [45,91,88],[side*36,0,2],[0,0,side*5]);
-    if (!bare) {
-      // Overlap the wrist pivot from the palm side, even during extreme wrist rotation.
-      hand(palm,[58,74,53],[side*34,0,51]);
+    if (bare) {
+      hand(wrist,[65,65,60],[0,0,0]);
+      hand(palm,[40,89,88],[side*36,0,2],[0,0,side*5]);
+    } else {
+      // A closed cuff extends inside the sleeve. The round joint stays covered
+      // as the palm rotates independently of the forearm.
+      piece(wrist,new T.CylinderGeometry(37,39,46,12),handCell,handTint,[0,0,-3],[90,0,0]);
+      piece(wrist,new T.SphereGeometry(38,12,8),handCell,handTint,[0,0,-4]);
+      hand(palm,[47,91,100],[side*36,0,8],[0,0,side*5]);
+      piece(palm,new T.CylinderGeometry(36,32,55,12),handCell,handTint,[side*34,0,49],[90,0,0]);
       hand(palm,[35,42,41],[side*24,21,26]);
-      piece(palm,new RoundedBoxGeometry(10,68,48,1,4),outfit.gloves==='knit'?cloth.rib:cloth.strap,
-        handTint,[side*56,2,5],[0,0,side*5]);
-      piece(wrist,new T.CylinderGeometry(39,39,17,10),cloth.strap,'#ffffff',[0,0,6],[90,0,0]);
     }
     const nail = (bone: T.Bone, z: number, width: number, height: number) =>
       piece(bone,new RoundedBoxGeometry(2,width,height,1,0.9),cloth.nail,handTint,
