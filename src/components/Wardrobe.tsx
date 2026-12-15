@@ -49,7 +49,7 @@ export function Wardrobe({ outfit, onChange }: { outfit: Outfit; onChange: (next
       <Tint label="Trim" value={custom.trim} change={trim=>patch({trim})}/>
       {outfit.gloves!=='bare' && <Tint label="Gloves" value={custom.gloveColor} change={gloveColor=>patch({gloveColor})}/>}
     </fieldset>}
-    <p>Your outfit applies to every preset and GLB export. Poses are saved separately.</p>
+    <p>Outfits are saved per preset and included in GLB exports.</p>
     <button type="button" className="fps-reset-look" onClick={()=>onChange(defaultOutfit)}>Reset outfit</button>
   </div>;
 }

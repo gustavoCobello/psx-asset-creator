@@ -3,7 +3,7 @@ import * as T from 'three';
 import { RoundedBoxGeometry } from 'three/addons/geometries/RoundedBoxGeometry.js';
 import { mergeGeometries } from 'three/addons/utils/BufferGeometryUtils.js';
 import { buildEditorPartGeometry } from './editor3dGeometry';
-import { createPresetModel, propAtlas } from './editor3dPresets';
+import { createPresetModel } from './editor3dPresets';
 import type { TextureAsset } from '../types/editor3d';
 
 type XYZ = [number, number, number];
@@ -113,7 +113,7 @@ export function buildViewModel(id: Loadout, textures: TextureAsset[], outfit: Ou
     const pieces = new Map<string, T.BufferGeometry[]>();
     const look = sleeveStyle(outfit);
     const bare = outfit.gloves === 'bare';
-    const handCell = { classic: 0, leather: cloth.black, tan: cloth.suede, knit: cloth.wool, bare: cloth.skin }[outfit.gloves];
+    const handCell = { leather: cloth.black, tan: cloth.suede, knit: cloth.wool, bare: cloth.skin }[outfit.gloves];
     const handTint = bare ? outfit.skin : outfit.style === 'custom' ? outfit.custom.gloveColor
       : outfit.gloves === 'knit' ? '#858d83' : '#ffffff';
     // Bake each rigid segment into one skinned mesh. The joint pivots remain editable in GLB.
@@ -140,27 +140,28 @@ export function buildViewModel(id: Loadout, textures: TextureAsset[], outfit: Ou
       pieces.get(atlas)!.push(geo.index ? geo.toNonIndexed() : geo);
       if (geo.index) geo.dispose();
     }
-    function hand(bone: T.Bone, size: XYZ, pos: XYZ, rot: XYZ = [0,0,0], tone = '#e5d6c6') {
-      const classic = outfit.gloves === 'classic';
-      const color = classic && outfit.style !== 'custom' ? tone : handTint;
+    function hand(bone: T.Bone, size: XYZ, pos: XYZ, rot: XYZ = [0,0,0]) {
       const geo = new RoundedBoxGeometry(...size,1,Math.min(...size)*(bare ? 0.42 : 0.32));
-      piece(bone, geo, handCell, color, pos, rot, classic ? propAtlas.id : clothingAtlas.id);
+      piece(bone, geo, handCell, handTint, pos, rot);
     }
     function sleeve(z: number, length: number, a: number, b: number, cell: number, color: string) {
       const geo = new T.CylinderGeometry(b,a,length,9);
-      if (look && length < 100) {
+      if (cell === cloth.stars && length < 100) {
+        // Place a single row of stars around the wide bell cuff.
+        const uv = geo.getAttribute('uv');
+        for (let i=0; i<uv.count; i++) uv.setY(i,0.27+uv.getY(i)*0.23);
+      } else if (length < 100) {
         // Sample a strip of fabric at sleeve scale instead of squeezing a whole tile into a seam.
         const uv = geo.getAttribute('uv');
         for (let i=0; i<uv.count; i++) {
           uv.setY(i, 0.5 + (uv.getY(i)-0.5)*length/225);
         }
       }
-      piece(elbow, geo, cell,color,[0,0,z],[90,0,0],
-        look ? clothingAtlas.id : propAtlas.id);
+      piece(elbow, geo, cell,color,[0,0,z],[90,0,0]);
     }
     // Rounded ends overlap both joints as the elbow bends.
     const upperProfile = [new T.Vector2(0,-50),new T.Vector2(61,-32)];
-    if (look?.cut==='puffer') {
+    if (look.cut==='puffer') {
       for (let row=0;row<5;row++) {
         const z = row*60, r = 91-row*4;
         for (const [dz,dr] of [[0,-6],[8,2],[28,6],[50,3]]) {
@@ -194,18 +195,26 @@ export function buildViewModel(id: Loadout, textures: TextureAsset[], outfit: Ou
       const v = j<=mid ? distance[j]/distance[mid] : (total-distance[j])/(total-distance[mid]);
       uv.setXY(i,1-Math.abs(2*uv.getX(i)-1),v);
     }
-    piece(upperArm,upperGeo,look?.cell ?? 8,
-      look?.color ?? '#768774',[0,0,0],[-90,0,0],look ? clothingAtlas.id : propAtlas.id);
-    if (!look) {
-      sleeve(126,252,67,49,8,'#768774');
-      sleeve(211,24,55,53,8,'#687263');
-      sleeve(248,42,55,47,8,'#a2ab94');
-      sleeve(282,42,49,42,11,'#aaa79b');
-      sleeve(307,35,45,41,0,'#e1d8ce');
-      sleeve(290,15,48,48,5,'#dbc9a4');
-    } else {
+    piece(upperArm,upperGeo,look.cell,look.color,[0,0,0],[-90,0,0]);
+    {
       const { cut, cell, color, cuff, trim } = look;
-      if (cut === 'puffer') {
+      if (cut === 'robe') {
+        sleeve(111,222,73,63,cell,color);
+        sleeve(249,76,63,76,cell,color);
+        sleeve(221,6,66,67,cloth.canvas,trim);
+        sleeve(275,5,76,77,cloth.canvas,trim);
+        sleeve(288,12,78,78,cloth.canvas,trim);
+        sleeve(302,30,48,39,cloth.nylon,'#462369');
+      } else if (cut === 'oilskin') {
+        sleeve(111,222,74,56,cell,color);
+        sleeve(242,85,63,53,cell,color);
+        sleeve(212,19,65,66,cloth.nylon,trim);
+        sleeve(219,5,67,67,cloth.canvas,'#ffffff');
+        sleeve(271,32,59,51,cell,color);
+        sleeve(268,9,59,59,cloth.canvas,'#ffe9b3');
+        sleeve(289,14,55,52,cloth.nylon,trim);
+        sleeve(305,23,51,41,cell,color);
+      } else if (cut === 'puffer') {
         // Continuous quilted profile with inset stitches between padded sections.
         const profile = [new T.Vector2(0,0)];
         for (let row=0; row<5; row++) {
@@ -229,7 +238,8 @@ export function buildViewModel(id: Loadout, textures: TextureAsset[], outfit: Ou
         sleeve(201,8,61,61,cloth.canvas,trim);
         sleeve(217,6,62,62,cloth.canvas,trim);
       }
-      sleeve(305,39,47,38,cloth.wool,cuff==='knit'?trim:'#504d4a');
+      if (cuff === 'storm') sleeve(319,17,42,38,cloth.wool,trim);
+      else sleeve(305,39,47,38,cloth.wool,cuff==='knit'?trim:'#504d4a');
       if (cuff === 'fur') {
         sleeve(298,27,57,53,cloth.fur,trim);
         sleeve(313,12,53,47,cloth.fur,trim);
@@ -242,12 +252,12 @@ export function buildViewModel(id: Loadout, textures: TextureAsset[], outfit: Ou
     hand(wrist,bare ? [65,65,60] : [73,73,56],[0,0,0]);
     hand(palm,bare ? [40,89,88] : [45,91,88],[side*36,0,2],[0,0,side*5]);
     if (!bare) {
-      if (outfit.gloves === 'classic') hand(palm,[12,69,53],[side*57,2,5],[0,0,side*5],'#958e83');
-      else {
-        piece(palm,new RoundedBoxGeometry(10,68,48,1,4),outfit.gloves==='knit'?cloth.rib:cloth.strap,
-          handTint,[side*56,2,5],[0,0,side*5]);
-        piece(wrist,new T.CylinderGeometry(39,39,17,10),cloth.strap,'#ffffff',[0,0,6],[90,0,0]);
-      }
+      // Overlap the wrist pivot from the palm side, even during extreme wrist rotation.
+      hand(palm,[58,74,53],[side*34,0,51]);
+      hand(palm,[35,42,41],[side*24,21,26]);
+      piece(palm,new RoundedBoxGeometry(10,68,48,1,4),outfit.gloves==='knit'?cloth.rib:cloth.strap,
+        handTint,[side*56,2,5],[0,0,side*5]);
+      piece(wrist,new T.CylinderGeometry(39,39,17,10),cloth.strap,'#ffffff',[0,0,6],[90,0,0]);
     }
     const nail = (bone: T.Bone, z: number, width: number, height: number) =>
       piece(bone,new RoundedBoxGeometry(2,width,height,1,0.9),cloth.nail,handTint,
@@ -260,16 +270,18 @@ export function buildViewModel(id: Loadout, textures: TextureAsset[], outfit: Ou
         const bone = joint(parent, 'Finger'+i+'_'+j, j === 0 ?
           [side*36, 32-i*21, -32 + (i===3 ? 9 : 0)] : [0,0,-lengths[j-1]]);
         digits.push({bone, factor:[0.38,0.95,0.78][j],base:0});
-        hand(bone,[21-j-(bare?2:0),20-j-(bare?1:0),lengths[j]+6],[0,0,-lengths[j]/2]);
+        if (!bare && j>0) piece(bone,new T.SphereGeometry(10.6-j*.6,8,5),handCell,handTint,[0,0,0]);
+        hand(bone,[(bare?19:22)-j,(bare?19:22)-j,lengths[j]+(bare?6:10)],[0,0,-lengths[j]/2]);
         if (bare && j===2) nail(bone,-lengths[j]*0.58,10,12);
         parent = bone;
       }
     }
     const thumb = joint(palm,'Thumb',[side*23,24,31]);
     digits.push({bone:thumb, factor:0.28, base:43});
-    hand(thumb,bare ? [24,25,48] : [27,28,48],[0,0,-19], [0,0,0],'#decbb4');
+    hand(thumb,bare ? [24,25,48] : [27,28,48],[0,0,-19]);
     const tip = joint(thumb,'ThumbTip',[0,0,-36]);
     digits.push({bone:tip,factor:-0.52,base:0});
+    if (!bare) piece(tip,new T.SphereGeometry(12,8,5),handCell,handTint,[0,0,0]);
     hand(tip,bare ? [21,22,38] : [24,24,38],[0,0,-15]);
     if (bare) piece(tip,new RoundedBoxGeometry(2,13,15,1,0.9),cloth.nail,handTint,[side*10.3,0,-21]);
     // One draw group per atlas, even when original and winter materials are mixed.

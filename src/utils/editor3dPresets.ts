@@ -39,6 +39,29 @@ function fabric(id:string,name:string):TextureAsset {
     pixels.data[k+3]=255;
   }
   ctx.putImageData(pixels,0,0);
+  if (id === clothingAtlas.id) {
+    // Cell 12. Leave the edges clear for filtering and the sleeve seam.
+    ctx.translate(0,384);
+    ctx.fillStyle='#24175a';
+    ctx.fillRect(0,0,128,128);
+    for(let x=0;x<128;x++){
+      ctx.fillStyle='rgba(132,113,230,'+(0.115+0.08*Math.cos(x*.32)+0.03*(x%2))+')';
+      ctx.fillRect(x,0,1,128);
+    }
+    for(let row=0;row<4;row++) for(let col=0;col<6;col++){
+      const x=12+col*20+(row%2)*6, y=16+row*31+(col%2)*5;
+      const big=(row+col)%3===0;
+      ctx.fillStyle=big?'#ffe298':'#f7bb55';
+      ctx.beginPath();
+      for(let n=0;n<10;n++){
+        const a=n*Math.PI/5-Math.PI/2, r=(n%2?0.43:1)*(big?8:5);
+        ctx.lineTo(x+Math.cos(a)*r,y+Math.sin(a)*r*1.45);
+      }
+      ctx.fill();
+      ctx.fillStyle='#fff2d0';
+      ctx.fillRect(x-6,y+12,1.5,2);
+    }
+  }
   return {id,name,width:512,height:512,canvas,dataUrl:canvas.toDataURL(),hasAlpha:false};
 }
 export async function loadStarterTextureAssets(){
