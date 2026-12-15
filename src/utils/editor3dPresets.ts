@@ -9,11 +9,12 @@ function makeId(prefix: string): string {
 import { parseRecipe } from './recipe';
 import { clothingAtlas } from './fpsOutfit';
 export const propAtlas={id:'studio_materials'};
+const harborId = 'harbor_surfaces';
 const library = import.meta.glob('../catalog/*.json',{eager:true,query:'?raw',import:'default'}) as Record<string,string>;
 export function createPresetModel(preset:ModelPresetId, textures:TextureAsset[]) {
   const source=library['../catalog/'+preset+'.json'];
   if(!source) throw Error('Unknown preset '+preset);
-  return parseRecipe(source).parts;
+  return parseRecipe(source, textures.some(t => t.id === harborId) ? harborId : null).parts;
 }
 
 function fabric(id:string,name:string):TextureAsset {
@@ -41,7 +42,13 @@ function fabric(id:string,name:string):TextureAsset {
   return {id,name,width:512,height:512,canvas,dataUrl:canvas.toDataURL(),hasAlpha:false};
 }
 export async function loadStarterTextureAssets(){
-  return [fabric(clothingAtlas.id,'Coastal Weaves'),fabric(propAtlas.id,'Workshop Fabrics')];
+  const assets = [fabric(clothingAtlas.id,'Coastal Weaves'),fabric(propAtlas.id,'Workshop Fabrics')];
+  try {
+    assets.unshift(await loadTextureAssetFromUrl('/harbor.png', 'Harbor Surfaces', harborId));
+  } catch (error) {
+    console.warn('Harbor atlas unavailable. Using preset colors.', error);
+  }
+  return assets;
 }
 function buildTextureAssetFromImage(
   img: HTMLImageElement,

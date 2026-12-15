@@ -2,6 +2,10 @@
 
 Created by [Gustavo Cobello](https://github.com/gustavoCobello).
 
+## Harbor Surfaces
+
+The eight catalog models use harbor.png. Choose Harbor Surfaces in the recipe panel to restore their textures. The atlas contains 16 photographic materials with inset UV borders. The standalone beacon example uses solid colors.
+
 ## Open a model
 
 1. In 3D Editor, expand **Import model recipe · JSON** and open **examples/beacon.json**. You can also paste a recipe directly into the text field.
