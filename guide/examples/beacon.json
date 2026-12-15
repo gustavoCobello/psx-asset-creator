@@ -1,0 +1,96 @@
+{
+  "version": 1,
+  "name": "Beacon",
+  "parts": [
+    {
+      "name": "Foot",
+      "shape": "cylinder",
+      "position": [
+        0,
+        0.05,
+        0
+      ],
+      "scale": [
+        0.48,
+        0.1,
+        0.48
+      ],
+      "color": "#263448"
+    },
+    {
+      "name": "Column",
+      "shape": "cylinder",
+      "position": [
+        0,
+        0.36,
+        0
+      ],
+      "scale": [
+        0.16,
+        0.52,
+        0.16
+      ],
+      "color": "#df8431"
+    },
+    {
+      "name": "Shelf",
+      "shape": "cylinder",
+      "position": [
+        0,
+        0.655,
+        0
+      ],
+      "scale": [
+        0.38,
+        0.07,
+        0.38
+      ],
+      "color": "#263448"
+    },
+    {
+      "name": "Lens",
+      "shape": "cylinder",
+      "position": [
+        0,
+        0.81,
+        0
+      ],
+      "scale": [
+        0.28,
+        0.24,
+        0.28
+      ],
+      "color": "#9fddd9"
+    },
+    {
+      "name": "Cap",
+      "shape": "cylinder",
+      "position": [
+        0,
+        0.97,
+        0
+      ],
+      "scale": [
+        0.4,
+        0.08,
+        0.4
+      ],
+      "color": "#263448"
+    },
+    {
+      "name": "Crown",
+      "shape": "spire",
+      "position": [
+        0,
+        1.08,
+        0
+      ],
+      "scale": [
+        0.34,
+        0.14,
+        0.34
+      ],
+      "color": "#bd582c"
+    }
+  ]
+}

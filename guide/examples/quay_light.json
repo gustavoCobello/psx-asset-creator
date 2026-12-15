@@ -1,0 +1,138 @@
+{
+  "name": "Quay Light",
+  "version": 1,
+  "parts": [
+    {
+      "name": "Base",
+      "shape": "cylinder",
+      "position": [
+        0,
+        0.05,
+        0
+      ],
+      "scale": [
+        0.57,
+        0.1,
+        0.57
+      ],
+      "color": "#273347",
+      "sides": 12,
+      "topRatio": 1
+    },
+    {
+      "name": "Stem",
+      "shape": "cylinder",
+      "position": [
+        0,
+        0.49,
+        0
+      ],
+      "scale": [
+        0.17,
+        0.8,
+        0.17
+      ],
+      "color": "#387b80",
+      "sides": 12,
+      "topRatio": 0.8
+    },
+    {
+      "name": "Collar",
+      "shape": "cylinder",
+      "position": [
+        0,
+        0.9,
+        0
+      ],
+      "scale": [
+        0.39,
+        0.08,
+        0.39
+      ],
+      "color": "#df9c46",
+      "sides": 12,
+      "topRatio": 1
+    },
+    {
+      "name": "Light",
+      "shape": "cylinder",
+      "position": [
+        0,
+        1.1,
+        0
+      ],
+      "scale": [
+        0.33,
+        0.32,
+        0.33
+      ],
+      "color": "#91d2d8",
+      "sides": 12,
+      "topRatio": 1
+    },
+    {
+      "name": "Shade",
+      "shape": "cylinder",
+      "position": [
+        0,
+        1.34,
+        0
+      ],
+      "scale": [
+        0.57,
+        0.16,
+        0.57
+      ],
+      "color": "#273347",
+      "sides": 12,
+      "topRatio": 0.38
+    },
+    {
+      "name": "Finial",
+      "shape": "cylinder",
+      "position": [
+        0,
+        1.46,
+        0
+      ],
+      "scale": [
+        0.11,
+        0.1,
+        0.11
+      ],
+      "color": "#df9c46",
+      "sides": 12,
+      "topRatio": 1
+    },
+    {
+      "name": "Cage -1",
+      "shape": "box",
+      "position": [
+        -0.17,
+        1.1,
+        0
+      ],
+      "scale": [
+        0.03,
+        0.33,
+        0.03
+      ],
+      "color": "#995437"
+    },
+    {
+      "name": "Cage 1",
+      "shape": "box",
+      "position": [
+        0.17,
+        1.1,
+        0
+      ],
+      "scale": [
+        0.03,
+        0.33,
+        0.03
+      ],
+      "color": "#995437"
+    }
+  ]
+}

@@ -1,0 +1,1347 @@
+{
+  "version": 1,
+  "name": "Signal Point",
+  "parts": [
+    {
+      "name": "Breakwater",
+      "shape": "cylinder",
+      "position": [
+        0,
+        0.115,
+        0
+      ],
+      "scale": [
+        2.7,
+        0.23,
+        2.7
+      ],
+      "color": "#515967",
+      "sides": 12,
+      "topRatio": 0.94
+    },
+    {
+      "name": "Stone foot",
+      "shape": "cylinder",
+      "position": [
+        0,
+        0.36,
+        0
+      ],
+      "scale": [
+        1.33,
+        0.26,
+        1.33
+      ],
+      "color": "#253746",
+      "sides": 12,
+      "topRatio": 0.91
+    },
+    {
+      "name": "Plinth",
+      "shape": "cylinder",
+      "position": [
+        0,
+        0.505,
+        0
+      ],
+      "scale": [
+        1.29,
+        0.07,
+        1.29
+      ],
+      "color": "#2a6668",
+      "sides": 12,
+      "topRatio": 1
+    },
+    {
+      "name": "Tower 0",
+      "shape": "cylinder",
+      "position": [
+        0,
+        0.82,
+        0
+      ],
+      "scale": [
+        1.14,
+        0.56,
+        1.14
+      ],
+      "color": "#efe0b5",
+      "sides": 12,
+      "topRatio": 0.91228
+    },
+    {
+      "name": "Joint 0",
+      "shape": "cylinder",
+      "position": [
+        0,
+        1.1,
+        0
+      ],
+      "scale": [
+        1.07,
+        0.035,
+        1.07
+      ],
+      "color": "#cbbd9e",
+      "sides": 12,
+      "topRatio": 1
+    },
+    {
+      "name": "Tower 1",
+      "shape": "cylinder",
+      "position": [
+        0,
+        1.38,
+        0
+      ],
+      "scale": [
+        1.04,
+        0.56,
+        1.04
+      ],
+      "color": "#bb4f36",
+      "sides": 12,
+      "topRatio": 0.90385
+    },
+    {
+      "name": "Joint 1",
+      "shape": "cylinder",
+      "position": [
+        0,
+        1.66,
+        0
+      ],
+      "scale": [
+        0.97,
+        0.035,
+        0.97
+      ],
+      "color": "#973b2c",
+      "sides": 12,
+      "topRatio": 1
+    },
+    {
+      "name": "Tower 2",
+      "shape": "cylinder",
+      "position": [
+        0,
+        1.94,
+        0
+      ],
+      "scale": [
+        0.94,
+        0.56,
+        0.94
+      ],
+      "color": "#efe0b5",
+      "sides": 12,
+      "topRatio": 0.89362
+    },
+    {
+      "name": "Joint 2",
+      "shape": "cylinder",
+      "position": [
+        0,
+        2.22,
+        0
+      ],
+      "scale": [
+        0.87,
+        0.035,
+        0.87
+      ],
+      "color": "#cbbd9e",
+      "sides": 12,
+      "topRatio": 1
+    },
+    {
+      "name": "Tower 3",
+      "shape": "cylinder",
+      "position": [
+        0,
+        2.5,
+        0
+      ],
+      "scale": [
+        0.84,
+        0.56,
+        0.84
+      ],
+      "color": "#bb4f36",
+      "sides": 12,
+      "topRatio": 0.88095
+    },
+    {
+      "name": "Joint 3",
+      "shape": "cylinder",
+      "position": [
+        0,
+        2.78,
+        0
+      ],
+      "scale": [
+        0.77,
+        0.035,
+        0.77
+      ],
+      "color": "#973b2c",
+      "sides": 12,
+      "topRatio": 1
+    },
+    {
+      "name": "Cornice",
+      "shape": "cylinder",
+      "position": [
+        0,
+        2.82,
+        0
+      ],
+      "scale": [
+        0.91,
+        0.06,
+        0.91
+      ],
+      "color": "#253746",
+      "sides": 12,
+      "topRatio": 1
+    },
+    {
+      "name": "Deck",
+      "shape": "cylinder",
+      "position": [
+        0,
+        2.9,
+        0
+      ],
+      "scale": [
+        1.46,
+        0.1,
+        1.46
+      ],
+      "color": "#2a6668",
+      "sides": 12,
+      "topRatio": 1
+    },
+    {
+      "name": "Lamp base",
+      "shape": "cylinder",
+      "position": [
+        0,
+        3.04,
+        0
+      ],
+      "scale": [
+        0.82,
+        0.18,
+        0.82
+      ],
+      "color": "#253746",
+      "sides": 12,
+      "topRatio": 1
+    },
+    {
+      "name": "Lens",
+      "shape": "cylinder",
+      "position": [
+        0,
+        3.38,
+        0
+      ],
+      "scale": [
+        0.47,
+        0.48,
+        0.47
+      ],
+      "color": "#fdbf56",
+      "sides": 12,
+      "topRatio": 1
+    },
+    {
+      "name": "Emitter",
+      "shape": "cylinder",
+      "position": [
+        0,
+        3.145,
+        0
+      ],
+      "scale": [
+        0.73,
+        0.045,
+        0.73
+      ],
+      "color": "#efe0b5",
+      "sides": 12,
+      "topRatio": 1
+    },
+    {
+      "name": "Roof",
+      "shape": "cylinder",
+      "position": [
+        0,
+        3.7,
+        0
+      ],
+      "scale": [
+        1.13,
+        0.2,
+        1.13
+      ],
+      "color": "#2a6668",
+      "sides": 12,
+      "topRatio": 0.33
+    },
+    {
+      "name": "Spire",
+      "shape": "cylinder",
+      "position": [
+        0,
+        3.96,
+        0
+      ],
+      "scale": [
+        0.15,
+        0.33,
+        0.15
+      ],
+      "color": "#253746",
+      "sides": 12,
+      "topRatio": 0.15
+    },
+    {
+      "name": "Rail 0",
+      "shape": "box",
+      "position": [
+        0,
+        3.13,
+        0.665
+      ],
+      "scale": [
+        0.028,
+        0.36,
+        0.028
+      ],
+      "color": "#253746",
+      "rotation": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "Handrail 0",
+      "shape": "box",
+      "position": [
+        0.16642,
+        3.31,
+        0.62109
+      ],
+      "scale": [
+        0.351,
+        0.032,
+        0.032
+      ],
+      "color": "#253746",
+      "rotation": [
+        0,
+        15,
+        0
+      ]
+    },
+    {
+      "name": "Mullion 0",
+      "shape": "box",
+      "position": [
+        0,
+        3.37,
+        0.33
+      ],
+      "scale": [
+        0.045,
+        0.51,
+        0.045
+      ],
+      "color": "#253746",
+      "rotation": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "Rail 1",
+      "shape": "box",
+      "position": [
+        0.3325,
+        3.13,
+        0.57591
+      ],
+      "scale": [
+        0.028,
+        0.36,
+        0.028
+      ],
+      "color": "#253746",
+      "rotation": [
+        0,
+        30,
+        0
+      ]
+    },
+    {
+      "name": "Handrail 1",
+      "shape": "box",
+      "position": [
+        0.45467,
+        3.31,
+        0.45467
+      ],
+      "scale": [
+        0.351,
+        0.032,
+        0.032
+      ],
+      "color": "#253746",
+      "rotation": [
+        0,
+        45,
+        0
+      ]
+    },
+    {
+      "name": "Rail 2",
+      "shape": "box",
+      "position": [
+        0.57591,
+        3.13,
+        0.3325
+      ],
+      "scale": [
+        0.028,
+        0.36,
+        0.028
+      ],
+      "color": "#253746",
+      "rotation": [
+        0,
+        60,
+        0
+      ]
+    },
+    {
+      "name": "Handrail 2",
+      "shape": "box",
+      "position": [
+        0.62109,
+        3.31,
+        0.16642
+      ],
+      "scale": [
+        0.351,
+        0.032,
+        0.032
+      ],
+      "color": "#253746",
+      "rotation": [
+        0,
+        75,
+        0
+      ]
+    },
+    {
+      "name": "Mullion 2",
+      "shape": "box",
+      "position": [
+        0.28579,
+        3.37,
+        0.165
+      ],
+      "scale": [
+        0.045,
+        0.51,
+        0.045
+      ],
+      "color": "#253746",
+      "rotation": [
+        0,
+        60,
+        0
+      ]
+    },
+    {
+      "name": "Rail 3",
+      "shape": "box",
+      "position": [
+        0.665,
+        3.13,
+        0
+      ],
+      "scale": [
+        0.028,
+        0.36,
+        0.028
+      ],
+      "color": "#253746",
+      "rotation": [
+        0,
+        90,
+        0
+      ]
+    },
+    {
+      "name": "Handrail 3",
+      "shape": "box",
+      "position": [
+        0.62109,
+        3.31,
+        -0.16642
+      ],
+      "scale": [
+        0.351,
+        0.032,
+        0.032
+      ],
+      "color": "#253746",
+      "rotation": [
+        0,
+        105,
+        0
+      ]
+    },
+    {
+      "name": "Rail 4",
+      "shape": "box",
+      "position": [
+        0.57591,
+        3.13,
+        -0.3325
+      ],
+      "scale": [
+        0.028,
+        0.36,
+        0.028
+      ],
+      "color": "#253746",
+      "rotation": [
+        0,
+        120,
+        0
+      ]
+    },
+    {
+      "name": "Handrail 4",
+      "shape": "box",
+      "position": [
+        0.45467,
+        3.31,
+        -0.45467
+      ],
+      "scale": [
+        0.351,
+        0.032,
+        0.032
+      ],
+      "color": "#253746",
+      "rotation": [
+        0,
+        135,
+        0
+      ]
+    },
+    {
+      "name": "Mullion 4",
+      "shape": "box",
+      "position": [
+        0.28579,
+        3.37,
+        -0.165
+      ],
+      "scale": [
+        0.045,
+        0.51,
+        0.045
+      ],
+      "color": "#253746",
+      "rotation": [
+        0,
+        120,
+        0
+      ]
+    },
+    {
+      "name": "Rail 5",
+      "shape": "box",
+      "position": [
+        0.3325,
+        3.13,
+        -0.57591
+      ],
+      "scale": [
+        0.028,
+        0.36,
+        0.028
+      ],
+      "color": "#253746",
+      "rotation": [
+        0,
+        150,
+        0
+      ]
+    },
+    {
+      "name": "Handrail 5",
+      "shape": "box",
+      "position": [
+        0.16642,
+        3.31,
+        -0.62109
+      ],
+      "scale": [
+        0.351,
+        0.032,
+        0.032
+      ],
+      "color": "#253746",
+      "rotation": [
+        0,
+        165,
+        0
+      ]
+    },
+    {
+      "name": "Rail 6",
+      "shape": "box",
+      "position": [
+        0,
+        3.13,
+        -0.665
+      ],
+      "scale": [
+        0.028,
+        0.36,
+        0.028
+      ],
+      "color": "#253746",
+      "rotation": [
+        0,
+        180,
+        0
+      ]
+    },
+    {
+      "name": "Handrail 6",
+      "shape": "box",
+      "position": [
+        -0.16642,
+        3.31,
+        -0.62109
+      ],
+      "scale": [
+        0.351,
+        0.032,
+        0.032
+      ],
+      "color": "#253746",
+      "rotation": [
+        0,
+        195,
+        0
+      ]
+    },
+    {
+      "name": "Mullion 6",
+      "shape": "box",
+      "position": [
+        0,
+        3.37,
+        -0.33
+      ],
+      "scale": [
+        0.045,
+        0.51,
+        0.045
+      ],
+      "color": "#253746",
+      "rotation": [
+        0,
+        180,
+        0
+      ]
+    },
+    {
+      "name": "Rail 7",
+      "shape": "box",
+      "position": [
+        -0.3325,
+        3.13,
+        -0.57591
+      ],
+      "scale": [
+        0.028,
+        0.36,
+        0.028
+      ],
+      "color": "#253746",
+      "rotation": [
+        0,
+        210,
+        0
+      ]
+    },
+    {
+      "name": "Handrail 7",
+      "shape": "box",
+      "position": [
+        -0.45467,
+        3.31,
+        -0.45467
+      ],
+      "scale": [
+        0.351,
+        0.032,
+        0.032
+      ],
+      "color": "#253746",
+      "rotation": [
+        0,
+        225,
+        0
+      ]
+    },
+    {
+      "name": "Rail 8",
+      "shape": "box",
+      "position": [
+        -0.57591,
+        3.13,
+        -0.3325
+      ],
+      "scale": [
+        0.028,
+        0.36,
+        0.028
+      ],
+      "color": "#253746",
+      "rotation": [
+        0,
+        240,
+        0
+      ]
+    },
+    {
+      "name": "Handrail 8",
+      "shape": "box",
+      "position": [
+        -0.62109,
+        3.31,
+        -0.16642
+      ],
+      "scale": [
+        0.351,
+        0.032,
+        0.032
+      ],
+      "color": "#253746",
+      "rotation": [
+        0,
+        255,
+        0
+      ]
+    },
+    {
+      "name": "Mullion 8",
+      "shape": "box",
+      "position": [
+        -0.28579,
+        3.37,
+        -0.165
+      ],
+      "scale": [
+        0.045,
+        0.51,
+        0.045
+      ],
+      "color": "#253746",
+      "rotation": [
+        0,
+        240,
+        0
+      ]
+    },
+    {
+      "name": "Rail 9",
+      "shape": "box",
+      "position": [
+        -0.665,
+        3.13,
+        0
+      ],
+      "scale": [
+        0.028,
+        0.36,
+        0.028
+      ],
+      "color": "#253746",
+      "rotation": [
+        0,
+        270,
+        0
+      ]
+    },
+    {
+      "name": "Handrail 9",
+      "shape": "box",
+      "position": [
+        -0.62109,
+        3.31,
+        0.16642
+      ],
+      "scale": [
+        0.351,
+        0.032,
+        0.032
+      ],
+      "color": "#253746",
+      "rotation": [
+        0,
+        285,
+        0
+      ]
+    },
+    {
+      "name": "Rail 10",
+      "shape": "box",
+      "position": [
+        -0.57591,
+        3.13,
+        0.3325
+      ],
+      "scale": [
+        0.028,
+        0.36,
+        0.028
+      ],
+      "color": "#253746",
+      "rotation": [
+        0,
+        300,
+        0
+      ]
+    },
+    {
+      "name": "Handrail 10",
+      "shape": "box",
+      "position": [
+        -0.45467,
+        3.31,
+        0.45467
+      ],
+      "scale": [
+        0.351,
+        0.032,
+        0.032
+      ],
+      "color": "#253746",
+      "rotation": [
+        0,
+        315,
+        0
+      ]
+    },
+    {
+      "name": "Mullion 10",
+      "shape": "box",
+      "position": [
+        -0.28579,
+        3.37,
+        0.165
+      ],
+      "scale": [
+        0.045,
+        0.51,
+        0.045
+      ],
+      "color": "#253746",
+      "rotation": [
+        0,
+        300,
+        0
+      ]
+    },
+    {
+      "name": "Rail 11",
+      "shape": "box",
+      "position": [
+        -0.3325,
+        3.13,
+        0.57591
+      ],
+      "scale": [
+        0.028,
+        0.36,
+        0.028
+      ],
+      "color": "#253746",
+      "rotation": [
+        0,
+        330,
+        0
+      ]
+    },
+    {
+      "name": "Handrail 11",
+      "shape": "box",
+      "position": [
+        -0.16642,
+        3.31,
+        0.62109
+      ],
+      "scale": [
+        0.351,
+        0.032,
+        0.032
+      ],
+      "color": "#253746",
+      "rotation": [
+        0,
+        345,
+        0
+      ]
+    },
+    {
+      "name": "Entry",
+      "shape": "box",
+      "position": [
+        0,
+        0.87,
+        0.552
+      ],
+      "scale": [
+        0.36,
+        0.67,
+        0.09
+      ],
+      "color": "#714737"
+    },
+    {
+      "name": "Door insert",
+      "shape": "box",
+      "position": [
+        0,
+        0.865,
+        0.603
+      ],
+      "scale": [
+        0.286,
+        0.54,
+        0.025
+      ],
+      "color": "#2a6668"
+    },
+    {
+      "name": "Knob",
+      "shape": "box",
+      "position": [
+        0.103,
+        0.81,
+        0.623
+      ],
+      "scale": [
+        0.035,
+        0.058,
+        0.034
+      ],
+      "color": "#fdbf56"
+    },
+    {
+      "name": "Door hood",
+      "shape": "box",
+      "position": [
+        0,
+        1.24,
+        0.584
+      ],
+      "scale": [
+        0.53,
+        0.05,
+        0.29
+      ],
+      "color": "#253746"
+    },
+    {
+      "name": "Step 0",
+      "shape": "box",
+      "position": [
+        0,
+        0.38,
+        0.71
+      ],
+      "scale": [
+        0.65,
+        0.3,
+        0.165
+      ],
+      "color": "#9f9683"
+    },
+    {
+      "name": "Step lip 0",
+      "shape": "box",
+      "position": [
+        0,
+        0.53,
+        0.71
+      ],
+      "scale": [
+        0.67,
+        0.024,
+        0.17
+      ],
+      "color": "#efe0b5"
+    },
+    {
+      "name": "Step 1",
+      "shape": "box",
+      "position": [
+        0,
+        0.33,
+        0.87
+      ],
+      "scale": [
+        0.65,
+        0.2,
+        0.165
+      ],
+      "color": "#9f9683"
+    },
+    {
+      "name": "Step lip 1",
+      "shape": "box",
+      "position": [
+        0,
+        0.43,
+        0.87
+      ],
+      "scale": [
+        0.67,
+        0.024,
+        0.17
+      ],
+      "color": "#efe0b5"
+    },
+    {
+      "name": "Step 2",
+      "shape": "box",
+      "position": [
+        0,
+        0.28,
+        1.03
+      ],
+      "scale": [
+        0.65,
+        0.1,
+        0.165
+      ],
+      "color": "#9f9683"
+    },
+    {
+      "name": "Step lip 2",
+      "shape": "box",
+      "position": [
+        0,
+        0.33,
+        1.03
+      ],
+      "scale": [
+        0.67,
+        0.024,
+        0.17
+      ],
+      "color": "#efe0b5"
+    },
+    {
+      "name": "Window 0",
+      "shape": "box",
+      "position": [
+        0,
+        1.49,
+        0.497
+      ],
+      "scale": [
+        0.172,
+        0.243,
+        0.051
+      ],
+      "color": "#253746"
+    },
+    {
+      "name": "Pane 0",
+      "shape": "box",
+      "position": [
+        0,
+        1.49,
+        0.526
+      ],
+      "scale": [
+        0.117,
+        0.18,
+        0.015
+      ],
+      "color": "#fdbf56"
+    },
+    {
+      "name": "Sill 0",
+      "shape": "box",
+      "position": [
+        0,
+        1.369,
+        0.517
+      ],
+      "scale": [
+        0.237,
+        0.037,
+        0.09
+      ],
+      "color": "#efe0b5"
+    },
+    {
+      "name": "Window 1",
+      "shape": "box",
+      "position": [
+        0,
+        2,
+        0.447
+      ],
+      "scale": [
+        0.172,
+        0.243,
+        0.051
+      ],
+      "color": "#253746"
+    },
+    {
+      "name": "Pane 1",
+      "shape": "box",
+      "position": [
+        0,
+        2,
+        0.476
+      ],
+      "scale": [
+        0.117,
+        0.18,
+        0.015
+      ],
+      "color": "#fdbf56"
+    },
+    {
+      "name": "Sill 1",
+      "shape": "box",
+      "position": [
+        0,
+        1.879,
+        0.467
+      ],
+      "scale": [
+        0.237,
+        0.037,
+        0.09
+      ],
+      "color": "#efe0b5"
+    },
+    {
+      "name": "Window 2",
+      "shape": "box",
+      "position": [
+        0,
+        2.51,
+        0.397
+      ],
+      "scale": [
+        0.172,
+        0.243,
+        0.051
+      ],
+      "color": "#253746"
+    },
+    {
+      "name": "Pane 2",
+      "shape": "box",
+      "position": [
+        0,
+        2.51,
+        0.426
+      ],
+      "scale": [
+        0.117,
+        0.18,
+        0.015
+      ],
+      "color": "#fdbf56"
+    },
+    {
+      "name": "Sill 2",
+      "shape": "box",
+      "position": [
+        0,
+        2.389,
+        0.417
+      ],
+      "scale": [
+        0.237,
+        0.037,
+        0.09
+      ],
+      "color": "#efe0b5"
+    },
+    {
+      "name": "Dock plank 0",
+      "shape": "box",
+      "position": [
+        -1.34,
+        0.24,
+        -0.365
+      ],
+      "scale": [
+        1.28,
+        0.076,
+        0.137
+      ],
+      "color": "#8f5c42"
+    },
+    {
+      "name": "Dock plank 1",
+      "shape": "box",
+      "position": [
+        -1.34,
+        0.24,
+        -0.219
+      ],
+      "scale": [
+        1.28,
+        0.076,
+        0.137
+      ],
+      "color": "#714737"
+    },
+    {
+      "name": "Dock plank 2",
+      "shape": "box",
+      "position": [
+        -1.34,
+        0.24,
+        -0.073
+      ],
+      "scale": [
+        1.28,
+        0.076,
+        0.137
+      ],
+      "color": "#8f5c42"
+    },
+    {
+      "name": "Dock plank 3",
+      "shape": "box",
+      "position": [
+        -1.34,
+        0.24,
+        0.073
+      ],
+      "scale": [
+        1.28,
+        0.076,
+        0.137
+      ],
+      "color": "#714737"
+    },
+    {
+      "name": "Dock plank 4",
+      "shape": "box",
+      "position": [
+        -1.34,
+        0.24,
+        0.219
+      ],
+      "scale": [
+        1.28,
+        0.076,
+        0.137
+      ],
+      "color": "#8f5c42"
+    },
+    {
+      "name": "Dock plank 5",
+      "shape": "box",
+      "position": [
+        -1.34,
+        0.24,
+        0.365
+      ],
+      "scale": [
+        1.28,
+        0.076,
+        0.137
+      ],
+      "color": "#714737"
+    },
+    {
+      "name": "Mooring -1 -1",
+      "shape": "cylinder",
+      "position": [
+        -1.847,
+        0.25,
+        -0.377
+      ],
+      "scale": [
+        0.109,
+        0.5,
+        0.109
+      ],
+      "color": "#253746"
+    },
+    {
+      "name": "Mooring -1 1",
+      "shape": "cylinder",
+      "position": [
+        -1.847,
+        0.25,
+        0.377
+      ],
+      "scale": [
+        0.109,
+        0.5,
+        0.109
+      ],
+      "color": "#253746"
+    },
+    {
+      "name": "Mooring 1 -1",
+      "shape": "cylinder",
+      "position": [
+        -0.853,
+        0.25,
+        -0.377
+      ],
+      "scale": [
+        0.109,
+        0.5,
+        0.109
+      ],
+      "color": "#253746"
+    },
+    {
+      "name": "Mooring 1 1",
+      "shape": "cylinder",
+      "position": [
+        -0.853,
+        0.25,
+        0.377
+      ],
+      "scale": [
+        0.109,
+        0.5,
+        0.109
+      ],
+      "color": "#253746"
+    }
+  ]
+}

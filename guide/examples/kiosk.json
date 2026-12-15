@@ -1,0 +1,269 @@
+{
+  "name": "Harbor Kiosk",
+  "version": 1,
+  "parts": [
+    {
+      "name": "Deck",
+      "shape": "box",
+      "position": [
+        0,
+        0.1,
+        0
+      ],
+      "scale": [
+        2.4,
+        0.2,
+        1.75
+      ],
+      "color": "#995437"
+    },
+    {
+      "name": "Station",
+      "shape": "box",
+      "position": [
+        0,
+        0.96,
+        -0.18
+      ],
+      "scale": [
+        2,
+        1.52,
+        1.22
+      ],
+      "color": "#387b80"
+    },
+    {
+      "name": "Canopy",
+      "shape": "box",
+      "position": [
+        0,
+        1.78,
+        -0.08
+      ],
+      "scale": [
+        2.28,
+        0.13,
+        1.63
+      ],
+      "color": "#273347"
+    },
+    {
+      "name": "Fascia",
+      "shape": "box",
+      "position": [
+        0,
+        1.74,
+        0.74
+      ],
+      "scale": [
+        2.3,
+        0.16,
+        0.055
+      ],
+      "color": "#df9c46"
+    },
+    {
+      "name": "Door",
+      "shape": "box",
+      "position": [
+        -0.55,
+        0.88,
+        0.46
+      ],
+      "scale": [
+        0.53,
+        1.36,
+        0.06
+      ],
+      "color": "#995437"
+    },
+    {
+      "name": "Door Glass",
+      "shape": "box",
+      "position": [
+        -0.55,
+        1.15,
+        0.495
+      ],
+      "scale": [
+        0.39,
+        0.45,
+        0.018
+      ],
+      "color": "#91d2d8"
+    },
+    {
+      "name": "Handle",
+      "shape": "box",
+      "position": [
+        -0.36,
+        0.82,
+        0.52
+      ],
+      "scale": [
+        0.05,
+        0.13,
+        0.048
+      ],
+      "color": "#df9c46"
+    },
+    {
+      "name": "Post -1",
+      "shape": "box",
+      "position": [
+        -1.02,
+        0.96,
+        0.65
+      ],
+      "scale": [
+        0.09,
+        1.52,
+        0.09
+      ],
+      "color": "#f0deaf"
+    },
+    {
+      "name": "Roof trim -1",
+      "shape": "box",
+      "position": [
+        -1.08,
+        1.87,
+        -0.08
+      ],
+      "scale": [
+        0.06,
+        0.08,
+        1.59
+      ],
+      "color": "#bb5036"
+    },
+    {
+      "name": "Post 1",
+      "shape": "box",
+      "position": [
+        1.02,
+        0.96,
+        0.65
+      ],
+      "scale": [
+        0.09,
+        1.52,
+        0.09
+      ],
+      "color": "#f0deaf"
+    },
+    {
+      "name": "Roof trim 1",
+      "shape": "box",
+      "position": [
+        1.08,
+        1.87,
+        -0.08
+      ],
+      "scale": [
+        0.06,
+        0.08,
+        1.59
+      ],
+      "color": "#bb5036"
+    },
+    {
+      "name": "Window 0",
+      "shape": "box",
+      "position": [
+        0.01,
+        1.12,
+        0.452
+      ],
+      "scale": [
+        0.3,
+        0.54,
+        0.056
+      ],
+      "color": "#91d2d8"
+    },
+    {
+      "name": "Window 1",
+      "shape": "box",
+      "position": [
+        0.35000000000000003,
+        1.12,
+        0.452
+      ],
+      "scale": [
+        0.3,
+        0.54,
+        0.056
+      ],
+      "color": "#91d2d8"
+    },
+    {
+      "name": "Window 2",
+      "shape": "box",
+      "position": [
+        0.6900000000000001,
+        1.12,
+        0.452
+      ],
+      "scale": [
+        0.3,
+        0.54,
+        0.056
+      ],
+      "color": "#91d2d8"
+    },
+    {
+      "name": "Counter",
+      "shape": "box",
+      "position": [
+        0.36,
+        0.81,
+        0.54
+      ],
+      "scale": [
+        1.19,
+        0.08,
+        0.32
+      ],
+      "color": "#f0deaf"
+    },
+    {
+      "name": "Sign",
+      "shape": "box",
+      "position": [
+        0,
+        2,
+        0.42
+      ],
+      "scale": [
+        1.16,
+        0.34,
+        0.08
+      ],
+      "color": "#bb5036"
+    },
+    {
+      "name": "Sign panel",
+      "shape": "box",
+      "position": [
+        0,
+        2,
+        0.465
+      ],
+      "scale": [
+        1.02,
+        0.23,
+        0.015
+      ],
+      "color": "#f0deaf",
+      "uv": {
+        "front": [
+          0.01,
+          0.01,
+          0.98,
+          0.22
+        ]
+      }
+    }
+  ]
+}

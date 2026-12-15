@@ -1,0 +1,303 @@
+{
+  "name": "Travel Radio",
+  "version": 1,
+  "parts": [
+    {
+      "name": "Housing",
+      "shape": "box",
+      "position": [
+        0,
+        0.32,
+        0
+      ],
+      "scale": [
+        0.93,
+        0.6,
+        0.31
+      ],
+      "color": "#387b80"
+    },
+    {
+      "name": "Front",
+      "shape": "box",
+      "position": [
+        0,
+        0.32,
+        0.161
+      ],
+      "scale": [
+        0.87,
+        0.51,
+        0.024
+      ],
+      "color": "#273347"
+    },
+    {
+      "name": "Grille 0",
+      "shape": "box",
+      "position": [
+        -0.375,
+        0.32,
+        0.18
+      ],
+      "scale": [
+        0.027,
+        0.413,
+        0.025
+      ],
+      "color": "#f0deaf"
+    },
+    {
+      "name": "Grille 1",
+      "shape": "box",
+      "position": [
+        -0.32,
+        0.32,
+        0.18
+      ],
+      "scale": [
+        0.027,
+        0.413,
+        0.025
+      ],
+      "color": "#f0deaf"
+    },
+    {
+      "name": "Grille 2",
+      "shape": "box",
+      "position": [
+        -0.265,
+        0.32,
+        0.18
+      ],
+      "scale": [
+        0.027,
+        0.413,
+        0.025
+      ],
+      "color": "#f0deaf"
+    },
+    {
+      "name": "Grille 3",
+      "shape": "box",
+      "position": [
+        -0.21,
+        0.32,
+        0.18
+      ],
+      "scale": [
+        0.027,
+        0.413,
+        0.025
+      ],
+      "color": "#f0deaf"
+    },
+    {
+      "name": "Grille 4",
+      "shape": "box",
+      "position": [
+        -0.155,
+        0.32,
+        0.18
+      ],
+      "scale": [
+        0.027,
+        0.413,
+        0.025
+      ],
+      "color": "#f0deaf"
+    },
+    {
+      "name": "Grille 5",
+      "shape": "box",
+      "position": [
+        -0.09999999999999998,
+        0.32,
+        0.18
+      ],
+      "scale": [
+        0.027,
+        0.413,
+        0.025
+      ],
+      "color": "#f0deaf"
+    },
+    {
+      "name": "Grille 6",
+      "shape": "box",
+      "position": [
+        -0.044999999999999984,
+        0.32,
+        0.18
+      ],
+      "scale": [
+        0.027,
+        0.413,
+        0.025
+      ],
+      "color": "#f0deaf"
+    },
+    {
+      "name": "Grille 7",
+      "shape": "box",
+      "position": [
+        0.010000000000000009,
+        0.32,
+        0.18
+      ],
+      "scale": [
+        0.027,
+        0.413,
+        0.025
+      ],
+      "color": "#f0deaf"
+    },
+    {
+      "name": "Display",
+      "shape": "box",
+      "position": [
+        0.225,
+        0.455,
+        0.181
+      ],
+      "scale": [
+        0.33,
+        0.12,
+        0.02
+      ],
+      "color": "#df9c46"
+    },
+    {
+      "name": "Needle",
+      "shape": "box",
+      "position": [
+        0.19,
+        0.455,
+        0.197
+      ],
+      "scale": [
+        0.012,
+        0.103,
+        0.01
+      ],
+      "color": "#bb5036"
+    },
+    {
+      "name": "Dial -1",
+      "shape": "cylinder",
+      "position": [
+        0.137,
+        0.235,
+        0.2
+      ],
+      "scale": [
+        0.138,
+        0.08,
+        0.138
+      ],
+      "color": "#995437",
+      "rotation": [
+        90,
+        0,
+        0
+      ],
+      "sides": 12
+    },
+    {
+      "name": "Grip -1",
+      "shape": "box",
+      "position": [
+        -0.25,
+        0.7,
+        0
+      ],
+      "scale": [
+        0.048,
+        0.17,
+        0.06
+      ],
+      "color": "#273347"
+    },
+    {
+      "name": "Foot -1",
+      "shape": "box",
+      "position": [
+        -0.33,
+        0.017,
+        0
+      ],
+      "scale": [
+        0.116,
+        0.034,
+        0.22
+      ],
+      "color": "#273347"
+    },
+    {
+      "name": "Dial 1",
+      "shape": "cylinder",
+      "position": [
+        0.323,
+        0.235,
+        0.2
+      ],
+      "scale": [
+        0.138,
+        0.08,
+        0.138
+      ],
+      "color": "#995437",
+      "rotation": [
+        90,
+        0,
+        0
+      ],
+      "sides": 12
+    },
+    {
+      "name": "Grip 1",
+      "shape": "box",
+      "position": [
+        0.25,
+        0.7,
+        0
+      ],
+      "scale": [
+        0.048,
+        0.17,
+        0.06
+      ],
+      "color": "#273347"
+    },
+    {
+      "name": "Foot 1",
+      "shape": "box",
+      "position": [
+        0.33,
+        0.017,
+        0
+      ],
+      "scale": [
+        0.116,
+        0.034,
+        0.22
+      ],
+      "color": "#273347"
+    },
+    {
+      "name": "Handle",
+      "shape": "box",
+      "position": [
+        0,
+        0.79,
+        0
+      ],
+      "scale": [
+        0.55,
+        0.05,
+        0.065
+      ],
+      "color": "#995437"
+    }
+  ]
+}

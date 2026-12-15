@@ -1,0 +1,294 @@
+{
+  "name": "Tide Wand",
+  "version": 1,
+  "parts": [
+    {
+      "name": "Grip",
+      "shape": "cylinder",
+      "position": [
+        0,
+        0.26,
+        0
+      ],
+      "scale": [
+        0.113,
+        0.52,
+        0.113
+      ],
+      "color": "#995437",
+      "sides": 12,
+      "topRatio": 1
+    },
+    {
+      "name": "Heel",
+      "shape": "cylinder",
+      "position": [
+        0,
+        0.044,
+        0
+      ],
+      "scale": [
+        0.156,
+        0.088,
+        0.156
+      ],
+      "color": "#df9c46",
+      "sides": 12,
+      "topRatio": 1
+    },
+    {
+      "name": "Band",
+      "shape": "cylinder",
+      "position": [
+        0,
+        0.5,
+        0
+      ],
+      "scale": [
+        0.172,
+        0.086,
+        0.172
+      ],
+      "color": "#df9c46",
+      "sides": 12,
+      "topRatio": 1
+    },
+    {
+      "name": "Finial",
+      "shape": "cylinder",
+      "position": [
+        0,
+        0.59,
+        0
+      ],
+      "scale": [
+        0.17,
+        0.12,
+        0.17
+      ],
+      "color": "#387b80",
+      "sides": 12,
+      "topRatio": 0.45
+    },
+    {
+      "name": "Halo 0",
+      "shape": "box",
+      "position": [
+        0,
+        1.02,
+        0
+      ],
+      "scale": [
+        0.138,
+        0.036,
+        0.045
+      ],
+      "color": "#df9c46",
+      "rotation": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "Halo 1",
+      "shape": "box",
+      "position": [
+        0.1205,
+        0.9808,
+        0
+      ],
+      "scale": [
+        0.138,
+        0.036,
+        0.045
+      ],
+      "color": "#df9c46",
+      "rotation": [
+        0,
+        0,
+        -36
+      ]
+    },
+    {
+      "name": "Halo 2",
+      "shape": "box",
+      "position": [
+        0.195,
+        0.8783,
+        0
+      ],
+      "scale": [
+        0.138,
+        0.036,
+        0.045
+      ],
+      "color": "#df9c46",
+      "rotation": [
+        0,
+        0,
+        -72
+      ]
+    },
+    {
+      "name": "Halo 3",
+      "shape": "box",
+      "position": [
+        0.195,
+        0.7517,
+        0
+      ],
+      "scale": [
+        0.138,
+        0.036,
+        0.045
+      ],
+      "color": "#df9c46",
+      "rotation": [
+        0,
+        0,
+        -108
+      ]
+    },
+    {
+      "name": "Halo 4",
+      "shape": "box",
+      "position": [
+        0.1205,
+        0.6492,
+        0
+      ],
+      "scale": [
+        0.138,
+        0.036,
+        0.045
+      ],
+      "color": "#df9c46",
+      "rotation": [
+        0,
+        0,
+        -144
+      ]
+    },
+    {
+      "name": "Halo 5",
+      "shape": "box",
+      "position": [
+        0,
+        0.61,
+        0
+      ],
+      "scale": [
+        0.138,
+        0.036,
+        0.045
+      ],
+      "color": "#df9c46",
+      "rotation": [
+        0,
+        0,
+        -180
+      ]
+    },
+    {
+      "name": "Halo 6",
+      "shape": "box",
+      "position": [
+        -0.1205,
+        0.6492,
+        0
+      ],
+      "scale": [
+        0.138,
+        0.036,
+        0.045
+      ],
+      "color": "#df9c46",
+      "rotation": [
+        0,
+        0,
+        -216
+      ]
+    },
+    {
+      "name": "Halo 7",
+      "shape": "box",
+      "position": [
+        -0.195,
+        0.7517,
+        0
+      ],
+      "scale": [
+        0.138,
+        0.036,
+        0.045
+      ],
+      "color": "#df9c46",
+      "rotation": [
+        0,
+        0,
+        -252
+      ]
+    },
+    {
+      "name": "Halo 8",
+      "shape": "box",
+      "position": [
+        -0.195,
+        0.8783,
+        0
+      ],
+      "scale": [
+        0.138,
+        0.036,
+        0.045
+      ],
+      "color": "#df9c46",
+      "rotation": [
+        0,
+        0,
+        -288
+      ]
+    },
+    {
+      "name": "Halo 9",
+      "shape": "box",
+      "position": [
+        -0.1205,
+        0.9808,
+        0
+      ],
+      "scale": [
+        0.138,
+        0.036,
+        0.045
+      ],
+      "color": "#df9c46",
+      "rotation": [
+        0,
+        0,
+        -324
+      ]
+    },
+    {
+      "name": "Prism",
+      "shape": "box",
+      "position": [
+        0,
+        0.818,
+        0
+      ],
+      "scale": [
+        0.158,
+        0.158,
+        0.158
+      ],
+      "color": "#91d2d8",
+      "rotation": [
+        0,
+        35,
+        45
+      ]
+    }
+  ]
+}

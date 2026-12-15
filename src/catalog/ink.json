@@ -1,0 +1,134 @@
+{
+  "name": "Tidal Ink",
+  "version": 1,
+  "parts": [
+    {
+      "name": "Foot",
+      "shape": "cylinder",
+      "position": [
+        0,
+        0.027,
+        0
+      ],
+      "scale": [
+        0.31,
+        0.054,
+        0.31
+      ],
+      "color": "#273347",
+      "sides": 12,
+      "topRatio": 1
+    },
+    {
+      "name": "Bottle",
+      "shape": "cylinder",
+      "position": [
+        0,
+        0.206,
+        0
+      ],
+      "scale": [
+        0.358,
+        0.32,
+        0.358
+      ],
+      "color": "#387b80",
+      "sides": 12,
+      "topRatio": 1
+    },
+    {
+      "name": "Shoulder",
+      "shape": "cylinder",
+      "position": [
+        0,
+        0.416,
+        0
+      ],
+      "scale": [
+        0.358,
+        0.1,
+        0.358
+      ],
+      "color": "#387b80",
+      "sides": 12,
+      "topRatio": 0.5
+    },
+    {
+      "name": "Seal",
+      "shape": "cylinder",
+      "position": [
+        0,
+        0.48,
+        0
+      ],
+      "scale": [
+        0.194,
+        0.048,
+        0.194
+      ],
+      "color": "#df9c46",
+      "sides": 12,
+      "topRatio": 1
+    },
+    {
+      "name": "Cork",
+      "shape": "cylinder",
+      "position": [
+        0,
+        0.536,
+        0
+      ],
+      "scale": [
+        0.148,
+        0.07,
+        0.148
+      ],
+      "color": "#995437",
+      "sides": 12,
+      "topRatio": 1
+    },
+    {
+      "name": "Tag",
+      "shape": "box",
+      "position": [
+        0,
+        0.22,
+        0.175
+      ],
+      "scale": [
+        0.166,
+        0.181,
+        0.025
+      ],
+      "color": "#f0deaf",
+      "uv": {
+        "front": [
+          0.02,
+          0.28,
+          0.21,
+          0.21
+        ]
+      }
+    },
+    {
+      "name": "Emblem",
+      "shape": "box",
+      "position": [
+        0,
+        0.22,
+        0.191
+      ],
+      "scale": [
+        0.077,
+        0.077,
+        0.01
+      ],
+      "color": "#bb5036",
+      "rotation": [
+        0,
+        0,
+        45
+      ]
+    }
+  ]
+}

@@ -1,0 +1,171 @@
+{
+  "name": "Map Desk",
+  "version": 1,
+  "parts": [
+    {
+      "name": "Leg -1 -1",
+      "shape": "box",
+      "position": [
+        -0.53,
+        0.42,
+        -0.22
+      ],
+      "scale": [
+        0.08,
+        0.84,
+        0.08
+      ],
+      "color": "#273347"
+    },
+    {
+      "name": "Leg -1 1",
+      "shape": "box",
+      "position": [
+        -0.53,
+        0.42,
+        0.22
+      ],
+      "scale": [
+        0.08,
+        0.84,
+        0.08
+      ],
+      "color": "#273347"
+    },
+    {
+      "name": "Leg 1 -1",
+      "shape": "box",
+      "position": [
+        0.53,
+        0.42,
+        -0.22
+      ],
+      "scale": [
+        0.08,
+        0.84,
+        0.08
+      ],
+      "color": "#273347"
+    },
+    {
+      "name": "Leg 1 1",
+      "shape": "box",
+      "position": [
+        0.53,
+        0.42,
+        0.22
+      ],
+      "scale": [
+        0.08,
+        0.84,
+        0.08
+      ],
+      "color": "#273347"
+    },
+    {
+      "name": "Shelf",
+      "shape": "box",
+      "position": [
+        0,
+        0.21,
+        0
+      ],
+      "scale": [
+        1.04,
+        0.065,
+        0.45
+      ],
+      "color": "#995437"
+    },
+    {
+      "name": "Worktop",
+      "shape": "box",
+      "position": [
+        0,
+        0.89,
+        0
+      ],
+      "scale": [
+        1.29,
+        0.1,
+        0.61
+      ],
+      "color": "#995437"
+    },
+    {
+      "name": "Drawer -1",
+      "shape": "box",
+      "position": [
+        -0.25,
+        0.69,
+        0
+      ],
+      "scale": [
+        0.48,
+        0.27,
+        0.42
+      ],
+      "color": "#387b80"
+    },
+    {
+      "name": "Pull -1",
+      "shape": "box",
+      "position": [
+        -0.25,
+        0.68,
+        0.23
+      ],
+      "scale": [
+        0.17,
+        0.034,
+        0.05
+      ],
+      "color": "#df9c46"
+    },
+    {
+      "name": "Drawer 1",
+      "shape": "box",
+      "position": [
+        0.25,
+        0.69,
+        0
+      ],
+      "scale": [
+        0.48,
+        0.27,
+        0.42
+      ],
+      "color": "#387b80"
+    },
+    {
+      "name": "Pull 1",
+      "shape": "box",
+      "position": [
+        0.25,
+        0.68,
+        0.23
+      ],
+      "scale": [
+        0.17,
+        0.034,
+        0.05
+      ],
+      "color": "#df9c46"
+    },
+    {
+      "name": "Backboard",
+      "shape": "box",
+      "position": [
+        0,
+        1.06,
+        -0.27
+      ],
+      "scale": [
+        1.22,
+        0.25,
+        0.06
+      ],
+      "color": "#273347"
+    }
+  ]
+}
